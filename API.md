@@ -1,10 +1,12 @@
-We've designed Omeka S to be API-centric, where most operations are executed through API calls. Resources may be registered in configuration and implemented with adapter and representation classes. The adapter is responsible for performing [SCRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations on a resource. A representation is a read-only, serializable object that represents a resource.
+Omeka S executes most operations through API calls. Resources are registered in configuration and implemented with adapter and representation classes. The adapter is responsible for performing [SCRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations on a resource. A representation is a read-only, serializable object that represents a resource.
+
+Let's say you want to get item \#100 from the database:
 
 ```php
 // Compose the request object.
 $request = new Request(Request::READ, 'item');
 $request->setId(100);
-// Execute the request. (Assume the API manager is already set.)
+// Execute the request.
 $response = $apiManager->execute($request);
 // Get the representation.
 $item = $response->getContent();
@@ -16,4 +18,8 @@ $item = $apiManager->read('item', 100)->getContent();
 echo Zend\Json\Json::encode($item, true);
 ```
 
-For HTTP clients we provide a RESTful interface on top of the API.
+For HTTP clients we provide a RESTful interface on top of the API. An HTTP request for the above example looks something like this:
+
+```
+http:/example.com/api/items/100
+```
