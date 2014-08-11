@@ -21,7 +21,7 @@ echo Zend\Json\Json::encode($item, true);
 For HTTP clients we provide a RESTful interface on top of the API. An HTTP request for the above example looks something like this:
 
 ```
-http://example.com/api/items/100
+http://your-domain.com/api/items/100
 ```
 
 ## API Resources
@@ -35,11 +35,11 @@ Resources are registered in configuration and implemented with adapter and repre
 Search for resources by criteria.
 
 ```php
-$response = $apiManager->search('resources', array('foo' => 'bar'));
+$response = $apiManager->search('your_resource', array('foo' => 'bar'));
 ```
 
 ```
-GET /api/resources?foo=bar
+GET /api/your_resource?foo=bar
 ```
 
 ### Create
@@ -47,11 +47,11 @@ GET /api/resources?foo=bar
 Create a resource.
 
 ```php
-$response = $apiManager->create('resources', array('foo' => 'bar'));
+$response = $apiManager->create('your_resource', array('foo' => 'bar'));
 ```
 
 ```
-POST /api/resources
+POST /api/your_resource
 Content-Type: application/json
 {"foo":"bar"}
 ```
@@ -61,7 +61,7 @@ Content-Type: application/json
 Create resources in batch.
 
 ```php
-$response = $apiManager->batchCreate('resources', array(
+$response = $apiManager->batchCreate('your_resource', array(
   array('foo' => 'bar'),
   array('baz' => 'bat'),
 ));
@@ -72,11 +72,11 @@ $response = $apiManager->batchCreate('resources', array(
 Get one resource.
 
 ```php
-$response = $apiManager->read('resources', 100);
+$response = $apiManager->read('your_resource', 100);
 ```
 
 ```
-GET /api/resources/100
+GET /api/your_resource/100
 ```
 
 ### Update
@@ -84,11 +84,11 @@ GET /api/resources/100
 Update a resource.
 
 ```php
-$response = $apiManager->update('resources', 100, array('foo' => 'bar'));
+$response = $apiManager->update('your_resource', 100, array('foo' => 'bar'));
 ```
 
 ```
-PUT /api/resources/100
+PUT /api/your_resource/100
 Content-Type: application/json
 {"foo":"bar"}
 ```
@@ -98,9 +98,9 @@ Content-Type: application/json
 Delete a resource.
 
 ```php
-$response = $apiManager->delete('resources', 100);
+$response = $apiManager->delete('your_resource', 100);
 ```
 
 ```
-DELETE /api/resources/100
+DELETE /api/your_resource/100
 ```
