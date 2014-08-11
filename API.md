@@ -1,6 +1,6 @@
-Omeka S executes most operations through API calls. Resources are registered in configuration and implemented with adapter and representation classes. The adapter is responsible for performing [SCRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations on a resource. A representation is a read-only, serializable object that represents a resource.
+## Introduction
 
-Let's say you want to get item \#100 from the database:
+Omeka S executes most operations through API calls. Let's say you want to get item \#100 from the database:
 
 ```php
 // Compose the request object.
@@ -23,3 +23,16 @@ For HTTP clients we provide a RESTful interface on top of the API. An HTTP reque
 ```
 http:/example.com/api/items/100
 ```
+
+## Resources
+
+Resources are registered in configuration and implemented with adapter and representation classes. The adapter is responsible for performing [SCRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations on a resource. A representation is a read-only, serializable object that represents a resource.
+
+## Operations
+
+* search
+* create
+* batch_create
+* read
+* update
+* delete
