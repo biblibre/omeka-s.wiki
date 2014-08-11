@@ -1,5 +1,3 @@
-# Working with SASS and CSS
-
 ## Installing
 
 Omeka S's CSS is generated using Sass, Compass, and Susy. These are all Ruby gems installed with the `gem` command:
