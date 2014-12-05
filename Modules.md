@@ -1,6 +1,6 @@
 ## Introduction
 
-You can extend the functionality of Omeka S writing an add-on component called a *module.*
+You can extend the functionality of Omeka S writing an add-on component called a *module.* Zend Framework 2 provides a substantial [framework for writing modules](http://framework.zend.com/manual/2.3/en/modules/zend.module-manager.intro.html), but Omeka S provides extra framework that makes the modules installable, upgradeable, and integratable.
 
 ## INI File
 
