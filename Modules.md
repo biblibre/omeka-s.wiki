@@ -2,6 +2,24 @@
 
 You can extend the functionality of Omeka S by writing an add-on component called a *module.* Zend Framework 2 provides a substantial [framework for writing modules](http://framework.zend.com/manual/2.3/en/modules/zend.module-manager.intro.html), but Omeka S provides extra structure that makes the modules installable, upgradeable, and integratable.
 
+## Directory Structure
+
+At a most basic level, a module directory is structured like so:
+
+```
+MyModule/
+    Module.php
+    config/
+        module.ini
+        module.config.php
+    src/
+        <library-directories-and-files>
+    view/
+        <module-namespace>/
+            <controller-directories>/
+                <action-files>.phtml
+```
+
 ## INI File
 
 Every module must have an INI file, a file containing basic information about the module. The file must be named `module.ini` and be saved in your module's `config/` directory.
