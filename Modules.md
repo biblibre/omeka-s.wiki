@@ -26,7 +26,7 @@ The name of the module directory ("MyModule" above) is significant. It must be a
 
 The Module.php file is required. It provides the methods needed to integrate your custom functionality with Omeka S.
 
-## INI File
+## config/module.ini
 
 Every module must have an INI file, a file containing basic information about the module. The file must be named `module.ini` and be saved in your module's `config/` directory.
 
