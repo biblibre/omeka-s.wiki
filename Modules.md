@@ -20,6 +20,12 @@ MyModule/
                 <action-files>.phtml
 ```
 
+The name of the module directory ("MyModule" above) is significant. It must be a reasonably unique, concise, and descriptive name of your module in CamelCase format.
+
+## Module.php
+
+The Module.php file is required. It provides the methods needed to integrate your custom functionality with Omeka S.
+
 ## INI File
 
 Every module must have an INI file, a file containing basic information about the module. The file must be named `module.ini` and be saved in your module's `config/` directory.
