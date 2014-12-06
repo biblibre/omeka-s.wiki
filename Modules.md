@@ -4,7 +4,7 @@ You can extend the functionality of Omeka S by writing an add-on component calle
 
 ## Directory Structure
 
-At a most basic level, a module directory is structured like so:
+At the most basic level, a module directory is structured like so:
 
 ```
 MyModule/
