@@ -34,6 +34,7 @@ Every module must have an INI file, a file containing basic information about th
 * version (required): The version of the current code state
 * author (optional): The author of the module
 * configurable (optional): Whether the module is configurable, true or false
+* description (optional): A description of the module
 * module_link (optional): An absolute URL to a page about the module
 * author_link (module): An absolute URL to a page about the author
 
@@ -42,6 +43,7 @@ name         = "My Module"
 version      = "1.0"
 author       = "My Organization"
 configurable = true
+description  = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget blandit tortor."
 module_link  = "http://my-organization.com/my-module"
 author_link  = "http://my-organization.com"
 ```
