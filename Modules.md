@@ -43,7 +43,7 @@ name         = "My Module"
 version      = "1.0"
 author       = "My Organization"
 configurable = true
-description  = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget blandit tortor."
+description  = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 module_link  = "http://my-organization.com/my-module"
 author_link  = "http://my-organization.com"
 ```
