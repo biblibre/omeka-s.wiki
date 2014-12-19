@@ -16,6 +16,10 @@ Then you need to update the installation schema:
 
 This will overwrite the existing installation schema with the most updated version of the data model.
 
-Now in git stage and commit the resulting changes.
+In order for Omeka to detect a new migration, you'll need to update the Omeka version number. Open Application/Module.php and increment the `VERSION` constant.
+
+Now stage and commit the resulting changes.
 
 `$ git add data/migration/000000000000_MyMigration.php data/install/schema.sql [+ any changed entities]`
+
+`$ git commit`
