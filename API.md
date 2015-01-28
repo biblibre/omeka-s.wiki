@@ -24,6 +24,8 @@ For HTTP clients we provide a RESTful interface on top of the API. An HTTP reque
 http://your-domain.com/api/items/100
 ```
 
+And the response will be formatted in [JSON-LD](http://json-ld.org/), a method of transporting Linked Data using JSON.
+
 ## API Resources
 
 Resources are registered in configuration and implemented with adapter and representation classes. The adapter is responsible for performing [SCRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations on a resource. A representation is a read-only, serializable object that represents a resource.
