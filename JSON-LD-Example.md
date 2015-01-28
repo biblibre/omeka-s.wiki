@@ -1,3 +1,11 @@
+Request:
+
+```
+http://your-domain.com/api/items/100
+```
+
+Response:
+
     {
       "@context": {
         "o": "http://omeka.org/s/vocabulary#",
