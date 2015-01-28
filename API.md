@@ -3,19 +3,19 @@
 Omeka S executes most operations through API calls. Let's say you want to get item \#100 from the database:
 
 ```php
-// Compose the request object.
+// Compose the request object
 $request = new Request(Request::READ, 'item');
 $request->setId(100);
-// Execute the request.
+// Execute the request
 $response = $apiManager->execute($request);
-// Get the representation.
+// Get the representation
 $item = $response->getContent();
 
-// The above could be written more concisely.
+// The above could be written more concisely (recommended usage)
 $item = $apiManager->read('item', 100)->getContent();
 
 // Do something with the representation.
-echo Zend\Json\Json::encode($item, true);
+echo $item->jsonSerialize();
 ```
 
 For HTTP clients we provide a RESTful interface on top of the API. An HTTP request for the above example looks something like this:
