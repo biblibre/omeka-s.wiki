@@ -24,7 +24,7 @@ For HTTP clients we provide a RESTful interface on top of the API. An HTTP reque
 http://your-domain.com/api/items/100
 ```
 
-And the response will be formatted in [JSON-LD](http://json-ld.org/), a method of transporting Linked Data using JSON.
+The HTTP response will be formatted in [JSON-LD](http://json-ld.org/), a method of transporting Linked Data using JSON. [Example JSON-LD](JSON-LD-Example)
 
 ## API Resources
 
