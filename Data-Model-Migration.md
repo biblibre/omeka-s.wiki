@@ -19,3 +19,7 @@ This will overwrite the existing installation schema with the most updated versi
 In order for Omeka to detect a new migration, you'll need to update the Omeka version number. Open Application/Module.php and increment the `VERSION` constant.
 
 Now stage and commit the resulting changes.
+
+It's a good idea to re-generate Doctrine proxies to bring them in line with your changes:
+
+`$ ant generate-proxies`
