@@ -1,7 +1,7 @@
 Request:
 
 ```
-http://your-domain.com/api/items/100
+http://your-domain.com/api/items/3
 ```
 
 Response:
