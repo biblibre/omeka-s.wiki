@@ -18,3 +18,6 @@ A major goal of Omeka S is to facilitate cross-system interaction, e.g. between 
 
 ## User and workflow management
 Omeka S will provide a basic structure that modules can use to design and add workflows and permissions logic specific to each organization's needs. Core permissions and workflow will be fairly general, and allow for more nuance as addon functionality.
+
+## Relation to Omeka 2
+Omeka 2 and Omeka S will exist and be maintained side-by-side for the foreseeable future.
