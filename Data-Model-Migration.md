@@ -10,16 +10,12 @@ Copy the resulting statements. Then you need to make a migration for the changes
 
 This will prompt you to name the migration. Do so and press enter. Once the task is finished, open the newly created migration file in data/migration/ (it's now prefixed with a datestamp) and use the provided connection object to make whatever changes need to be made, using the SQL you copied previously.
 
-Then you need to update the installation schema:
+Then you need to update the static database-related files:
 
-`$ ant create-schema`
+`$ ant update-db-data`
 
-This will overwrite the existing installation schema with the most updated version of the data model.
+This will overwrite the existing installation schema with the most updated version of the data model, and re-generate Doctrine's proxy classes.
 
 In order for Omeka to detect a new migration, you'll need to update the Omeka version number. Open Application/Module.php and increment the `VERSION` constant.
 
 Now stage and commit the resulting changes.
-
-It's a good idea to re-generate Doctrine proxies to bring them in line with your changes:
-
-`$ ant generate-proxies`
