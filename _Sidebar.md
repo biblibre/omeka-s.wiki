@@ -10,3 +10,4 @@
 * [[Working with SASS and CSS|Working-with-SASS-and-CSS]]
 
 **End User**
+* [[Add an Item|2-Add-an-Item-Resource]]
