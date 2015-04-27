@@ -47,3 +47,39 @@ description  = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 module_link  = "http://my-organization.com/my-module"
 author_link  = "http://my-organization.com"
 ```
+
+## Make a Module Configurable
+
+To enable module configuration, remember to set `configurable = true` in config/module.ini and use the `getConfigForm()` and `handleConfigForm()` methods in your module class, like below:
+
+```php
+use Zend\View\Model\ViewModel;
+use Zend\Mvc\Controller\AbstractController;
+
+class Module extends AbstractModule
+{
+    /** Module body **/
+
+    /**
+     * Get this module's configuration form.
+     *
+     * @param ViewModel $view
+     * @return string
+     */
+    public function getConfigForm(ViewModel $view)
+    {
+        return '<input name="foo">';
+    }
+
+    /**
+     * Handle this module's configuration form.
+     *
+     * @param AbstractController $controller
+     * @return bool False if there was an error during handling
+     */
+    public function handleConfigForm(AbstractController $controller)
+    {
+        return true;
+    }
+}
+```
