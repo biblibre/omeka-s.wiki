@@ -2,6 +2,7 @@
 [[What to expect in Omeka S|What-to-expect-in-Omeka-S]]
 
 **Developer**
+* [[Access Control|Access-Control]]
 * [[API]]
 * [[Data Model Migration|Data-Model-Migration]]
 * [[JSON LD Example|JSON-LD-Example]]
