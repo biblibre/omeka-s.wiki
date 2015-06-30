@@ -1,7 +1,7 @@
 [[Home]]  
 [[What to expect in Omeka S|What-to-expect-in-Omeka-S]]
 
-**Developer**
+**Developer Documentation**
 * [[Access Control|Access-Control]]
 * [[API]]
 * [[Data Model Migration|Data-Model-Migration]]
