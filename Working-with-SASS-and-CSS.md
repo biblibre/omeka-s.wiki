@@ -4,7 +4,7 @@ Omeka S's CSS is generated using Sass, Compass, and Susy. These are all Ruby gem
 
 ```
 gem install sass
-gem install compass-core compass --pre
+gem install compass
 gem install susy
 ```
 
