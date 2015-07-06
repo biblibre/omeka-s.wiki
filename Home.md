@@ -13,7 +13,7 @@ More details about the evolving shape of Omeka S can be found on the ["What to e
 More detailed information about the differences between Omeka Classic and Omeka S can be found in these documentation pages:
 
 * [Glossary of Omeka S Concepts](https://github.com/omeka/omeka-s-enduser/blob/master/glossary.md)
-* [Items](https://github.com/omeka/omeka-s-enduser/blob/master/content/Items.md)
+* [Items](https://github.com/omeka/omeka-s-enduser/blob/master/content/items.md)
 * [Item Sets](https://github.com/omeka/omeka-s-enduser/blob/master/content/item-sets.md)
 * [Media](https://github.com/omeka/omeka-s-enduser/blob/master/content/media.md)
 * [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-templates.md)
