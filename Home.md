@@ -19,6 +19,8 @@ More detailed information about the differences between Omeka Classic and Omeka 
 * [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-templates.md)
 * [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/content/vocabularies.md)
 
+And in the [End User Documentation](https://github.com/omeka/omeka-s-enduser)
+
 ## Releases
 
 Current packaged releases of Omeka S are available on the [releases page](https://github.com/omeka/omeka-s/releases).
