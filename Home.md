@@ -10,16 +10,20 @@ More details about the evolving shape of Omeka S can be found on the ["What to e
 
 ## End User Information
 
-More detailed information about the differences between Omeka Classic and Omeka S can be found in these documentation pages:
+The [End User Documentation](https://github.com/omeka/omeka-s-enduser) has its own repository. 
 
+Specific pages include:
 * [Glossary of Omeka S Concepts](https://github.com/omeka/omeka-s-enduser/blob/master/glossary.md)
+* [Admin Dashboard](https://github.com/omeka/omeka-s-enduser/blob/master/admin-dashboard.md)
 * [Items](https://github.com/omeka/omeka-s-enduser/blob/master/content/items.md)
 * [Item Sets](https://github.com/omeka/omeka-s-enduser/blob/master/content/item-sets.md)
-* [Media](https://github.com/omeka/omeka-s-enduser/blob/master/content/media.md)
-* [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-templates.md)
 * [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/content/vocabularies.md)
-
-And in the [End User Documentation](https://github.com/omeka/omeka-s-enduser)
+* [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-templates.md)
+* [Users](https://github.com/omeka/omeka-s-enduser/blob/master/users.md)
+* [Modules]
+* [Jobs](https://github.com/omeka/omeka-s-enduser/blob/master/jobs.md)
+* [Sites](https://github.com/omeka/omeka-s-enduser/blob/master/sites/sites.md)
+* [Settings](https://github.com/omeka/omeka-s-enduser/blob/master/settings.md)
 
 ## Releases
 
