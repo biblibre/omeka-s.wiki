@@ -26,7 +26,7 @@ User Roles include: Global Administrator, Site Administrator, Editor, Reviewer, 
 Users may create items, by selecting from the available vocabulary elements for description, and then attaching media if desired. To facilitate easy item description, users may create resource templates that can be reused. Items may be organized into Item Sets for organizational purposes.
 
 ## Sites
-Users can create sites, which are composed of individual pages. Users can then attach items to and other content to the pages. Pages may be nested and arranged to build a custom navigation.
+Users can create sites, which are composed of individual pages. Users can then attach items to and other content to the pages. Pages may be nested and arranged to build a custom navigation. [This functionality under current development.]
 
 ## Relation to Omeka 2
-Omeka 2 and Omeka S will exist and be maintained side-by-side for the foreseeable future.
+Omeka Classic (2.x) and Omeka S will exist and be maintained side-by-side for the foreseeable future.
