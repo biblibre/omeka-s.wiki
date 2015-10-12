@@ -18,7 +18,7 @@ Specific pages include:
 * [Items](https://github.com/omeka/omeka-s-enduser/blob/master/content/items.md)
 * [Item Sets](https://github.com/omeka/omeka-s-enduser/blob/master/content/item-sets.md)
 * [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/content/vocabularies.md)
-* [Resource Templates](omeka-s-enduser/content/resource-template.md)
+* [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-template.md)
 * [Users](https://github.com/omeka/omeka-s-enduser/blob/master/users.md)
 * [Modules]
 * [Jobs](https://github.com/omeka/omeka-s-enduser/blob/master/jobs.md)
