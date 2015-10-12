@@ -10,7 +10,7 @@ More details about the evolving shape of Omeka S can be found on the ["What to e
 
 ## End User Information
 
-The [End User Documentation](https://github.com/omeka/omeka-s-enduser) has its own repository. 
+The [End User Documentation](https://github.com/omeka/omeka-s-enduser) has its own [repository](https://github.com/omeka/omeka-s-enduser).
 
 Specific pages include:
 * [Glossary of Omeka S Concepts](https://github.com/omeka/omeka-s-enduser/blob/master/glossary.md)
@@ -20,7 +20,7 @@ Specific pages include:
 * [Vocabularies](https://github.com/omeka/omeka-s-enduser/blob/master/content/vocabularies.md)
 * [Resource Templates](https://github.com/omeka/omeka-s-enduser/blob/master/content/resource-template.md)
 * [Users](https://github.com/omeka/omeka-s-enduser/blob/master/users.md)
-* [Modules]
+* [Modules](https://github.com/omeka/omeka-s-enduser/blob/master/modules/modules.md)
 * [Jobs](https://github.com/omeka/omeka-s-enduser/blob/master/jobs.md)
 * [Sites](https://github.com/omeka/omeka-s-enduser/blob/master/sites/sites.md)
 * [Settings](https://github.com/omeka/omeka-s-enduser/blob/master/settings.md)
