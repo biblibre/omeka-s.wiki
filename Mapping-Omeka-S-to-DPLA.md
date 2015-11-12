@@ -1,4 +1,4 @@
-This document describes best practices for *Hubs* to aggregate resources from *Contributing Institutions* using Omeka S, as defined in DPLA's Metadata Application Profile version 4.0.
+This document describes best practices for *Hubs* to aggregate resources from Omeka S *Contributing Institutions*, as defined in DPLA's Metadata Application Profile version 4.0.
 
 ## dpla:SourceResource
 
