@@ -6,6 +6,7 @@
 * [[API]]
 * [[Data Model Migration|Data-Model-Migration]]
 * [[JSON LD Example|JSON-LD-Example]]
+* [[Mapping Omeka S to DPLA|Mapping-Omeka-S-to-DPLA]]
 * [[Modules]]
 * [[Working with SASS and CSS|Working-with-SASS-and-CSS]]
 
