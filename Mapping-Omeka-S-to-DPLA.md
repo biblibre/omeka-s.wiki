@@ -1,0 +1,55 @@
+This document describes best practices for *Hubs* to aggregate resources from *Contributing Institutions* using Omeka S, as defined in DPLA's Metadata Application Profile version 4.0.
+
+## dpla:SourceResource
+
+Omeka S items described by the default "Base Resource" resource template are compatible with `dpla:SourceResource`:
+
+Label | o:item | dpla:SourceResource
+--- | --- | ---
+Title | dcterms:title | dcterms:title
+Rights | dcterms:rights | dc:rights
+Type | dcterms:type | dcterms:type
+Creator | dcterms:creator | dcterms:creator
+Date | dcterms:date | dc:date
+Description | dcterms:description | dcterms:description
+Format | dcterms:format | dc:format
+Language | dcterms:language | dcterms:language
+Place | dcterms:spatial | dcterms:spatial
+Publisher | dcterms:publisher | dc:publisher
+Alternative Title | dcterms:alternative | dcterms:alternative
+Contributor | dcterms:contributor | dcterms:contributor
+Extent | dcterms:extent | dcterms:extent
+Identifier | dcterms:identifier | dcterms:identifier
+Relation | dcterms:relation | dc:relation
+Is Replaced By | dcterms:isReplacedBy | dcterms:isReplacedBy
+Replaces | dcterms:replaces | dcterms:replaces
+Rights Holder | dcterms:rightsHolder | dcterms:rightsHolder
+Subject | dcterms:subject | dcterms:subject
+Temporal Coverage | dcterms:temporal | dcterms:temporal
+Collection | o:item_set/o:site | dcterms:isPartOf
+Genre | ??? | edm:hasType
+
+## edm:WebResource
+
+Omeka S media assigned to items described by the default "Base Resource" resource template are compatible with `edm:WebResource`:
+
+Label | o:media | edm:WebResource
+--- | --- | ---
+File Format | o:media_type | dc:format
+Rights | dcterms:rights | dc:rights
+Standardized Rights Statement | ??? | edm:rights
+
+## ore:Aggregation
+
+Label | Omeka S | DPLA
+--- | --- | ---
+Aggregated SR | o:item | edm:aggregatedCHO
+Data Provider | ??? | edm:dataProvider
+Digital Resource Original Record | ??? | dpla:originalRecord
+Has View | o:media | edm:hasView
+Intermediate Provider | ??? | dpla:intermediateProvider
+Is Shown at | URL of JSON-LD representation of o:item | edm:isShownAt
+Object | ??? | edm:object
+Preview | URL of thumbnail image of primary image | edm:preview
+Provider | ??? | edm:provider
+Standardized Rights Statement | ??? | edm:rights
