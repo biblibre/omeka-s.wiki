@@ -33,7 +33,7 @@ Genre | ??? | edm:hasType
 
 ## edm:WebResource
 
-Omeka S _media_ assigned to items described by the default "Base Resource" resource template are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
+Omeka S _media_ are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
 
 Label | o:media | edm:WebResource
 --- | --- | ---
@@ -42,6 +42,8 @@ Rights | dcterms:rights | dc:rights
 Standardized Rights Statement | ??? | edm:rights
 
 ## ore:Aggregation
+
+Aggregations are contextual and therefore mappings are largely up to the discretion of individual Hubs.
 
 Label | Omeka S | DPLA
 --- | --- | ---
