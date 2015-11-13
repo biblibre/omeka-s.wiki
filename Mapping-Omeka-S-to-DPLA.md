@@ -4,7 +4,7 @@ Fields marked with "???" are inconclusive or up to the discretion of individual 
 
 ## dpla:SourceResource
 
-Omeka S items described by the default "Base Resource" resource template are compatible with dpla:SourceResource. We included the template to encourage users to describe their resources using a baseline of metadata standards. Even so, Hubs can aggregate any item so long as "Title" and "Rights" (the required properties) can be derived.
+Omeka S _items_ described by the default "Base Resource" resource template are compatible with dpla:SourceResource. We included the template to encourage users to describe their resources using a baseline of metadata standards. Even so, Hubs can aggregate any item so long as "Title" and "Rights" (the required properties) can be derived.
 
 Label | o:item | dpla:SourceResource
 --- | --- | ---
@@ -33,7 +33,7 @@ Genre | ??? | edm:hasType
 
 ## edm:WebResource
 
-Omeka S media assigned to items described by the default "Base Resource" resource template are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
+Omeka S _media_ assigned to items described by the default "Base Resource" resource template are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
 
 Label | o:media | edm:WebResource
 --- | --- | ---
