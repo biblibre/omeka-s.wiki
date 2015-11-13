@@ -33,7 +33,7 @@ Genre | ??? | edm:hasType
 
 ## edm:WebResource
 
-Omeka S _media_ are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
+Omeka S _media_ are attached to items and are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
 
 Label | o:media | edm:WebResource
 --- | --- | ---
