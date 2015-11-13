@@ -4,7 +4,7 @@ Fields marked with "???" are inconclusive or up to the discretion of individual 
 
 ## dpla:SourceResource
 
-Omeka S items described by the default "Base Resource" resource template are compatible with dpla:SourceResource.
+Omeka S items described by the default "Base Resource" resource template are compatible with dpla:SourceResource. We included the template to encourage users to describe their resources using, at the very least, a baseline of metadata standards. Even so, Hubs can aggregate any item so long as title and rights (the only required properties) can be derived.
 
 Label | o:item | dpla:SourceResource
 --- | --- | ---
