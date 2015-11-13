@@ -4,7 +4,7 @@ Fields marked with "???" are inconclusive or up to the discretion of individual 
 
 ## dpla:SourceResource
 
-Omeka S items described by the default "Base Resource" resource template are compatible with `dpla:SourceResource`:
+Omeka S items described by the default "Base Resource" resource template are compatible with dpla:SourceResource.
 
 Label | o:item | dpla:SourceResource
 --- | --- | ---
@@ -33,7 +33,7 @@ Genre | ??? | edm:hasType
 
 ## edm:WebResource
 
-Omeka S media assigned to items described by the default "Base Resource" resource template are compatible with `edm:WebResource`:
+Omeka S media assigned to items described by the default "Base Resource" resource template are compatible with edm:WebResource. Although Omeka S allows individual media to be richly described, DPLA does not provide mapping between web resources and edm:WebResource beyond the below properties.
 
 Label | o:media | edm:WebResource
 --- | --- | ---
