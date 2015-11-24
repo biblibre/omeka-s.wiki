@@ -1,0 +1,92 @@
+## session
+* **config**: Session configuration options. Options can be found in [Zend's documentation](http://framework.zend.com/manual/current/en/modules/zend.session.config.html).
+* **save_handler**: The session save handler service (must implement `Zend\Session\SaveHandler\SaveHandlerInterface`). Set this to `null` to use the database save handler.
+
+## listeners
+A list of MVC listeners.
+
+## view_manager
+View manager options.
+
+## assets
+* **use_externals**: Whether to use external assets.
+* **externals**: Lists of external asset URLs, keyed by local asset path.
+
+## permissions
+* **acl_resources**: A list of resources to load into the access control list.
+
+## temp_dir
+The path to the temporary directory.
+
+## entity_manager
+Entity manager options.
+
+## installer
+Lists of tasks to run during installation.
+
+## translator
+* **locale**: The language code for this locale.
+* **translation_file_patterns**: Options for translation.
+
+## loggers
+* **application**: Logging options for application-level messages.
+* **sql**: Logging options for SQL-level messages.
+
+Each logger can be toggled on or off using **log**. The path to each log file is stored in **path**.
+
+## http_client
+* **adapter**: The connection adapter class to use.
+* **sslcapath**: The path to the SSL certificate directory.
+* **sslcafile**: The path to the SSL certificate file.
+
+You can add other configuration options to this list, from [Zend's](http://framework.zend.com/manual/current/en/modules/zend.http.client.html) [documentation](http://framework.zend.com/manual/current/en/modules/zend.http.client.adapters.html).
+
+## cli
+* **execute_strategy**: The CLI execution strategy to use, either "exec" to use PHP's `exec()` or "proc_open" to use PHP's `proc_open()`. 
+* **phpcli_path**: The path to PHP CLI.
+
+## file_manager
+* **store**: The file store service, responsible for managing the storage of files.
+* **thumbnailer**: The thumbnailer service, responsible for creating derivative images of files.
+* **thumbnail_types**: The types of thumbnails to create and store, including the strategy and pixels constraint.
+* **thumbnail_options**
+  * **imagemagick_dir**: The path to the directory where the ImageMagick command is. 
+  * **page**: The page from which to create a thumbnail in a multi-paged file.
+* **thumbnail_fallbacks**: A list of fallback images for files that have no thumbnail derivatives, keyd by the original file type.
+
+## service_manager
+A list of services.
+
+## controllers
+A list of controllers.
+
+## controller_plugins
+A list of controller plugins.
+
+## api_adapters
+A list of API adapters.
+
+## view_helpers
+A list of view helpers.
+
+## block_layouts
+A list of block layouts.
+
+## navigation_links
+A list of navigation links.
+
+## media_ingesters
+A list of media ingesters.
+
+## media_renderers
+A list of media renderers.
+
+## file_renderers
+A list of file renderers.
+
+## oembed
+A whitelist of URL patterns for oEmbed media.
+
+## mail
+* **transport**: 
+* **default_message_options**: 
