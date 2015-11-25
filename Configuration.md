@@ -3,23 +3,28 @@
 * **save_handler**: The session save handler service (must implement `Zend\Session\SaveHandler\SaveHandlerInterface`). Set this to `null` to use the database save handler.
 
 ## listeners
-A list of MVC listeners.
+A list of MVC listeners. Add module-specific listeners to [MVC events](http://framework.zend.com/manual/current/en/modules/zend.mvc.mvc-event.html).
 
 ## view_manager
-View manager options.
+View manager options. Options can be found in [Zend's documentation](http://framework.zend.com/manual/current/en/modules/zend.view.quick-start.html#configuration).
 
 ## assets
+Configuration for asset files.
 * **use_externals**: Whether to use external assets.
 * **externals**: Lists of external asset URLs, keyed by local asset path.
 
 ## permissions
-* **acl_resources**: A list of resources to load into the access control list.
+Configuration for the access control list (ACL).
+* **acl_resources**: A list of resources to load into the access control list. API adapters, Doctrine entities, and controllers that are registered in configuration are automatically loaded.
 
 ## temp_dir
 The path to the temporary directory.
 
 ## entity_manager
-Entity manager options.
+Doctrine entity manager options.
+* **is_dev_mode**: Whether to run the entity manager in development mode. See [Doctrine's documentation](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/configuration.html#obtaining-an-entitymanager) for more information.
+* **mapping_classes_paths**: A list of paths containing Doctrine entity classes.
+* **resource_discriminator_map**: A list of entities that are mapped to Omeka's Resource entity (for first-class resources that can be described using values, i.e. RDF).
 
 ## installer
 Lists of tasks to run during installation.
