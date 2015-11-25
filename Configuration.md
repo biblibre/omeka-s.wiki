@@ -4,7 +4,7 @@ You can configure Omeka S by editing `config/local.config.php`. Options from the
 * `application/config/navigation.config.php`
 * `application/config/routes.config.php`
 
-Local configuration comes with options that are likely to be changed from one installation to another. Feel free to add more depending on your system's requirements.
+Local configuration comes with options that are most likely to be changed from one installation to another. Feel free to add more depending on your system's requirements.
 
 ## navigation
 Navigation configuration. Details about configuration can be found in [Zend's documentation](http://framework.zend.com/manual/current/en/modules/zend.navigation.quick-start.html).
