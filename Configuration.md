@@ -1,3 +1,5 @@
+You can configure Omeka S by editing `config/local.config.php`. Options from the application and module configuration files are merged into local configuration and used by Omeka S services to operate the application. For reference you can open `application/config/module.config.php` to see the default options, but do not modify the file.
+
 ## session
 * **config**: Session configuration options. Options can be found in [Zend's documentation](http://framework.zend.com/manual/current/en/modules/zend.session.config.html).
 * **save_handler**: The session save handler service (must implement `Zend\Session\SaveHandler\SaveHandlerInterface`). Set this to `null` to use the database save handler.
