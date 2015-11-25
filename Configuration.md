@@ -1,7 +1,10 @@
-You can configure Omeka S by editing `config/local.config.php`. Options from the application and module configuration files are merged into local configuration and used by Omeka S services to operate the application. See the following files to reference default options (do not modify the files):
+You can configure Omeka S by editing `config/local.config.php`. Options from the application and module configuration files are merged into local configuration and used by Omeka S services to operate the application. See the following files to reference default options and their format (do not modify the files):
+
 * `application/config/module.config.php`
 * `application/config/navigation.config.php`
 * `application/config/routes.config.php`
+
+Local configuration already contains options that are likely to be changed from one installation to another.
 
 ## navigation
 Navigation configuration. Details about configuration can be found in [Zend's documentation](http://framework.zend.com/manual/current/en/modules/zend.navigation.quick-start.html).
