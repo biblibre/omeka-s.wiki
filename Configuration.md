@@ -53,8 +53,6 @@ Logging options for application-level messages.
 * **log**: Whether to log messages.
 * **path**: The path to the log file. The file must be writable by your web server.
 
-Each logger can be toggled on or off using **log**. The path to each log file is stored in **path**.
-
 ## http_client
 * **adapter**: The connection adapter class to use.
 * **sslcapath**: The path to the SSL certificate directory.
