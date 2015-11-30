@@ -48,9 +48,10 @@ Doctrine entity manager options.
 * **locale**: The language code for this locale.
 * **translation_file_patterns**: Options for translation.
 
-## loggers
-* **application**: Logging options for application-level messages.
-* **sql**: Logging options for SQL-level messages.
+## logger
+Logging options for application-level messages.
+* **log**: Whether to log messages.
+* **path**: The path to the log file. The file must be writable by your web server.
 
 Each logger can be toggled on or off using **log**. The path to each log file is stored in **path**.
 
