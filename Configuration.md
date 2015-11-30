@@ -38,10 +38,11 @@ The path to the temporary directory.
 Doctrine entity manager options.
 * **is_dev_mode**: Whether to run the entity manager in development mode. See [Doctrine's documentation](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/configuration.html#obtaining-an-entitymanager) for more information.
 * **mapping_classes_paths**: A list of paths containing Doctrine entity classes.
-* **resource_discriminator_map**: A list of entities that are mapped to Omeka's Resource entity (for first-class resources that can be described using values, i.e. RDF).
+* **resource_discriminator_map**: A list of entities that are mapped to Omeka's Resource entity (for first-class resources that can be described using values).
 
 ## installer
-Lists of tasks to run during installation.
+* **pre_tasks**: A list of tasks to run before installation, usually to check environment.
+* **tasks**: A list of tasks to run during installation.
 
 ## translator
 * **locale**: The language code for this locale.
