@@ -58,17 +58,23 @@ All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these 
 * **queryBuilder**: The Doctrine query builder.
 * **request**: The API request.
 
+Triggered during an API `search` operation, after the adapter builds the initial query.
+
 ## api.find.query
 
 * **services**: The service locator.
 * **queryBuilder**: The Doctrine query builder.
 * **request**: The API request.
 
+Triggered anytime an adapter attempts to find an entity.
+
 ## api.find.post
 
 * **services**: The service locator.
 * **entity**: The found entity.
 * **request**: The API request.
+
+Triggered during the API `read` and `delete` operations, after an entity is found.
 
 ## api.validate.data.pre
 
@@ -77,9 +83,13 @@ All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these 
 * **request**: The API request.
 * **errorStore**: The error store.
 
+Triggered during the API `create`, `batch_create`, and `update` operations, before entity hydration.
+
 ## api.validate.entity.pre
 
 * **services**: The service locator.
 * **entity**: The hydrated entity.
 * **request**: The API request.
 * **errorStore**: The error store.
+
+Triggered during the API `create`, `batch_create`, and `update` operations, after entity hydration.
