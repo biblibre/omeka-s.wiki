@@ -1,16 +1,18 @@
-Below is a list of events that Omeka triggers during critical moments of operation. Modules may attach listeners to these events that extend Omeka's functionality. For example, in `Module::attachListeners()` you run custom code after an item is created:
+Below is a list of events that Omeka triggers during critical moments of operation. Modules may attach listeners to these events and extend Omeka's functionality. For example, in `Module::attachListeners()` you can run custom code after an item is created:
 
 ```php
 $sharedEventManager->attach(
-  'Omeka\Api\Adapter\ItemAdapter',
-  'api.create.post',
-  function (\Zend\EventManager\Event $event) {
-    $response = $this->getParam('response');
-    $item = $response->getContent();
-    // do something
-  }
+    'Omeka\Api\Adapter\ItemAdapter',
+    'api.create.post',
+    function (\Zend\EventManager\Event $event) {
+        $response = $this->getParam('response');
+        $item = $response->getContent();
+        // do something
+    }
 );
 ```
+
+We use Zend Framework's EventManager component, so many questions can be answered by reading [the documentation](http://framework.zend.com/manual/current/en/modules/zend.event-manager.event-manager.html).
 
 # API Adapters
 
