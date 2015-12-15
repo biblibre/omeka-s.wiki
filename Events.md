@@ -32,3 +32,38 @@ Triggered before executing a particular API operation. Replace the asterisk with
 
 Triggered after executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
 
+# API Entity Adapters
+
+All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these events.
+
+## api.search.query
+
+* services
+* queryBuilder
+* request
+
+## api.find.query
+
+* services
+* queryBuilder
+* request
+
+## api.find.post
+
+* services
+* entity
+* request
+
+## api.validate.data.pre
+
+* services
+* entity
+* request
+* errorStore
+
+## api.validate.entity.pre
+
+* services
+* entity
+* request
+* errorStore
