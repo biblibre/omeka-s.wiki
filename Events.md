@@ -1,10 +1,12 @@
-Below is a list of events that Omeka triggers during critical times of operation. Modules may attach to these events to extend Omeka's functionality. For example, in your module's `Module::attachListeners()`:
+Below is a list of events that Omeka triggers during critical moments of operation. Modules may attach listeners to these events that extend Omeka's functionality. For example, in `Module::attachListeners()` you run custom code after an item is created:
 
 ```php
 $sharedEventManager->attach(
   'Omeka\Api\Adapter\ItemAdapter',
   'api.create.post',
   function (\Zend\EventManager\Event $event) {
+    $response = $this->getParam('response');
+    $item = $response->getContent();
     // do something
   }
 );
