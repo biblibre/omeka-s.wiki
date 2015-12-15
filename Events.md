@@ -21,30 +21,30 @@ All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events
 ## api.execute.pre
 
 * **services**: The service locator.
-* **request**: The API request object.
+* **request**: The API request.
 
 Triggered before executing any API operation.
 
 ## api.execute.post
 
 * **services**: The service locator.
-* **request**: The API request object.
-* **response**: The API response object.
+* **request**: The API request.
+* **response**: The API response.
 
-Triggered after executing any API operation.
+Triggered after executing any API operation. Does not trigger if a non-validation exception is thrown during execution.
 
 ## api.*.pre
 
 * **services**: The service locator.
-* **request**: The API request object.
+* **request**: The API request.
 
 Triggered before executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
 
 ## api.*.post
 
 * **services**: The service locator.
-* **request**: The API request object.
-* **response**: The API response object.
+* **request**: The API request.
+* **response**: The API response.
 
 Triggered after executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
 
@@ -54,32 +54,32 @@ All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these 
 
 ## api.search.query
 
-* services
-* queryBuilder
-* request
+* **services**: The service locator.
+* **queryBuilder**: The Doctrine query builder.
+* **request**: The API request.
 
 ## api.find.query
 
-* services
-* queryBuilder
-* request
+* **services**: The service locator.
+* **queryBuilder**: The Doctrine query builder.
+* **request**: The API request.
 
 ## api.find.post
 
-* services
-* entity
-* request
+* **services**: The service locator.
+* **entity**: The found entity.
+* **request**: The API request.
 
 ## api.validate.data.pre
 
-* services
-* entity
-* request
-* errorStore
+* **services**: The service locator.
+* **entity**: The un-hydrated entity.
+* **request**: The API request.
+* **errorStore**: The error store.
 
 ## api.validate.entity.pre
 
-* services
-* entity
-* request
-* errorStore
+* **services**: The service locator.
+* **entity**: The hydrated entity.
+* **request**: The API request.
+* **errorStore**: The error store.
