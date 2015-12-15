@@ -14,7 +14,7 @@ $sharedEventManager->attach(
 
 We use Zend Framework's EventManager component, so many questions can be answered by reading [the documentation](http://framework.zend.com/manual/current/en/modules/zend.event-manager.event-manager.html).
 
-# API Adapters
+# API Adapter Events
 
 All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events.
 
@@ -48,7 +48,7 @@ Triggered before executing a particular API operation. Replace the asterisk with
 
 Triggered after executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
 
-# API Entity Adapters
+# API Entity Adapter Events
 
 All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these events.
 
@@ -93,3 +93,19 @@ Triggered during the API `create`, `batch_create`, and `update` operations, befo
 * **errorStore**: The error store.
 
 Triggered during the API `create`, `batch_create`, and `update` operations, after entity hydration.
+
+# Doctrine Lifecycle Events
+
+All classes that implement `Omeka\Entity\EntityInterface` trigger these events. These delegate selected [Doctrine lifecycle events](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/events.html) to Omeka events.
+
+## entity.remove.pre
+
+## entity.remove.post
+
+## entity.persist.pre
+
+## entity.persist.post
+
+## entity.update.pre
+
+## entity.update.post
