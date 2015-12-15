@@ -96,16 +96,40 @@ Triggered during the API `create`, `batch_create`, and `update` operations, afte
 
 # Doctrine Lifecycle Events
 
-All classes that implement `Omeka\Entity\EntityInterface` trigger these events. These delegate selected [Doctrine lifecycle events](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/events.html) to Omeka events.
+All classes that implement `Omeka\Entity\EntityInterface` trigger these events. These delegate selected [Doctrine lifecycle events](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/events.html#lifecycle-events) to Omeka events.
 
 ## entity.remove.pre
 
+* **services**: The service locator.
+
+See the `preRemove` lifecycle event.
+
 ## entity.remove.post
+
+* **services**: The service locator.
+
+See the `postRemove` lifecycle event.
 
 ## entity.persist.pre
 
+* **services**: The service locator.
+
+See the `prePersist` lifecycle event.
+
 ## entity.persist.post
+
+* **services**: The service locator.
+
+See the `postPersist` lifecycle event.
 
 ## entity.update.pre
 
+* **services**: The service locator.
+
+See the `preUpdate` lifecycle event.
+
 ## entity.update.post
+
+* **services**: The service locator.
+
+See the `postUpdate` lifecycle event.
