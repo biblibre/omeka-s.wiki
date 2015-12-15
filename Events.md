@@ -1,3 +1,15 @@
+Below is a list of events that Omeka triggers during critical times of operation. Modules may attach to these events to extend Omeka's functionality. For example, in your module's `Module::attachListeners()`:
+
+```php
+$sharedEventManager->attach(
+  'Omeka\Api\Adapter\ItemAdapter',
+  'api.create.post',
+  function (\Zend\EventManager\Event $event) {
+    // do something
+  }
+);
+```
+
 # API Adapters
 
 All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events.
