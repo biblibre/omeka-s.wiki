@@ -1,0 +1,34 @@
+# API Adapters
+
+All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events.
+
+## api.execute.pre
+
+* **services**: The service locator.
+* **request**: The API request object.
+
+Triggered before executing any API operation.
+
+## api.execute.post
+
+* **services**: The service locator.
+* **request**: The API request object.
+* **response**: The API response object.
+
+Triggered after executing any API operation.
+
+## api.*.pre
+
+* **services**: The service locator.
+* **request**: The API request object.
+
+Triggered before executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
+
+## api.*.post
+
+* **services**: The service locator.
+* **request**: The API request object.
+* **response**: The API response object.
+
+Triggered after executing a particular API operation. Replace the asterisk with one of the following operations: `search`, `create`, `batch_create`, `read`, `update`, or `delete`.
+
