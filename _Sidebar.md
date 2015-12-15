@@ -6,6 +6,7 @@
 * [[API]]
 * [[Configuration]]
 * [[Data Model Migration|Data-Model-Migration]]
+* [[Events|Events]]
 * [[JSON LD Example|JSON-LD-Example]]
 * [[Mapping Omeka S to DPLA|Mapping-Omeka-S-to-DPLA]]
 * [[Modules]]
