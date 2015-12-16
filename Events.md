@@ -187,3 +187,20 @@ Triggered after show page markup.
 * **services**: The service locator.
 
 Triggered after browse page markup.
+
+# Miscellaneous Events
+
+## acl
+
+* **services**: The service locator.
+
+Triggered after setting default ACL roles, resources, and rules. Use the event's `getTarget()` to get the ACL object.
+
+## site_settings.form
+
+* **services**: The service locator.
+* **form**: The site settings form.
+
+Triggered in the site admin settings action. Use the event's `getTarget()` to get the controller object.
+
+## service.registered_names
