@@ -143,7 +143,7 @@ See the `postUpdate` lifecycle event.
 
 All classes that extend `Omeka\Api\Representation\AbstractRepresentation` trigger this event.
 
-Triggered after the serialization of a representation's JSON-LD. To filter the JSON-LD listeners may modify the `jsonLd` parameter and set it back to the event.
+Triggered after the serialization of a representation's JSON-LD. To filter the JSON-LD, listeners may modify the `jsonLd` parameter and set it back to the event.
 
 ## rep.value.html
 
@@ -162,4 +162,4 @@ And for URI values:
 
 The `Omeka\Api\Representation\ValueRepresentation` class triggers this event.
 
-Triggered after getting a Value representation's text (for display on a webpage).
+Triggered after getting a Value representation's text (for display on a webpage). To filter the text, listeners may modify the `html` parameter and set it back to the event.
