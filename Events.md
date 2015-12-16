@@ -16,7 +16,7 @@ We use Zend Framework's EventManager component, so many questions can be answere
 
 # API Adapter Events
 
-All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events.
+All classes that extend `Omeka\Api\Adapter\AbstractAdapter` trigger these events. Use the event's `getTarget()` to get the adapter object.
 
 ## api.execute.pre
 
@@ -50,7 +50,7 @@ Triggered after executing a particular API operation. Replace the asterisk with 
 
 # API Entity Adapter Events
 
-All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these events.
+All classes that extend `Omeka\Api\Adapter\AbstractEntityAdapter` trigger these events. Use the event's `getTarget()` to get the adapter object.
 
 ## api.search.query
 
@@ -96,7 +96,7 @@ Triggered during the API `create`, `batch_create`, and `update` operations, afte
 
 # Doctrine Lifecycle Events
 
-All classes that implement `Omeka\Entity\EntityInterface` trigger these events. These delegate selected [Doctrine lifecycle events](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/events.html#lifecycle-events) to Omeka events.
+All classes that implement `Omeka\Entity\EntityInterface` trigger these events. Use the event's `getTarget()` to get the entity object. These delegate selected [Doctrine lifecycle events](http://doctrine-orm.readthedocs.org/projects/doctrine-orm/en/latest/reference/events.html#lifecycle-events) to Omeka events.
 
 ## entity.remove.pre
 
@@ -136,6 +136,8 @@ See the `postUpdate` lifecycle event.
 
 # API Representation Events
 
+Use the event's `getTarget()` to get the representation object.
+
 ## rep.resource.json
 
 * **services**: The service locator.
@@ -166,7 +168,7 @@ Triggered after getting a Value representation's text (for display on a webpage)
 
 # View Events
 
-The `trigger` view helper triggers these events at strategic locations in view templates. Use the controller's invokable service name as the event identifier. Use `$event->getTarget()` to get the view renderer. Any markup echoed in listeners will render on page.
+The `trigger` view helper triggers these events at strategic locations within view templates. Use the controller's invokable service name as the event identifier. Use the event's `getTarget()` to get the view renderer. Any markup echoed in listeners will render on page.
 
 ## view.layout
 
