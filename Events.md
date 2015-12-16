@@ -166,9 +166,7 @@ Triggered after getting a Value representation's text (for display on a webpage)
 
 # View Events
 
-The `trigger` view helper triggers these events at strategic locations in view templates. Use the controller's invokable service name as the event identifier. Use `$event->getTarget()` to get the view renderer.
-
-Use these events to modify views. Any markup echoed in listeners will render on the page.
+The `trigger` view helper triggers these events at strategic locations in view templates. Use the controller's invokable service name as the event identifier. Use `$event->getTarget()` to get the view renderer. Any markup echoed in listeners will render on page.
 
 ## view.layout
 
