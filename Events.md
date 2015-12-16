@@ -204,3 +204,8 @@ Triggered after setting default ACL roles, resources, and rules. Use the event's
 Triggered in the site admin settings action. Use the event's `getTarget()` to get the controller object.
 
 ## service.registered_names
+
+* **services**: The service locator.
+* **registered_names**: An array of registered names.
+
+Triggered when getting the registered names of certain Omeka services (using `getRegisteredNames()`). Use the event's `getTarget()` to get the service plugin manager. To filter the names, listeners may modify the `registered_names` parameter and set it back to the event.
