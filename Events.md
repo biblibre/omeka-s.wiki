@@ -163,3 +163,25 @@ And for URI values:
 The `Omeka\Api\Representation\ValueRepresentation` class triggers this event.
 
 Triggered after getting a Value representation's text (for display on a webpage). To filter the text, listeners may modify the `html` parameter and set it back to the event.
+
+# View Events
+
+The `trigger` view helper triggers these events at strategic locations in view templates. Use the controller's invokable service name as the event identifier. Use `$event->getTarget()` to get the view renderer.
+
+## view.layout
+
+* **services**: The service locator.
+
+Triggered within a view layout.
+
+## view.show.after
+
+* **services**: The service locator.
+
+Triggered after show pages.
+
+## view.browse.after
+
+* **services**: The service locator.
+
+Triggered after browse pages.
