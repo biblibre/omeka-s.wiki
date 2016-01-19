@@ -151,18 +151,7 @@ Triggered after the serialization of a representation's JSON-LD. To filter the J
 
 * **html**: The value text.
 
-In addition, for resource values:
-
-* **targetUrl**: The resource URL.
-* **targetId**: The resource identifier.
-* **label**: The resource's display title.
-
-And for URI values:
-
-* **targetUrl**: The URI.
-* **label**: The URI's label.
-
-The `Omeka\Api\Representation\ValueRepresentation` class triggers this event.
+The `Omeka\Api\Representation\ValueRepresentation` class triggers this event. All information about the value is available in the event's target object, including target URL, target ID (for resource value), and label.
 
 Triggered after getting a Value representation's text (for display on a webpage). To filter the text, listeners may modify the `html` parameter and set it back to the event.
 
