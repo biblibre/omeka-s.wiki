@@ -177,6 +177,18 @@ Triggered after show page markup.
 
 Triggered after browse page markup.
 
+## view.add.after
+
+* **services**: The service locator.
+
+Triggered after add page markup.
+
+## view.edit.after
+
+* **services**: The service locator.
+
+Triggered after edit page markup.
+
 # Miscellaneous Events
 
 ## acl
