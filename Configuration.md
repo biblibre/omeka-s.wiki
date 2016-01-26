@@ -88,6 +88,9 @@ A list of API adapters.
 ## view_helpers
 A list of view helpers.
 
+## data_types
+A list of data types.
+
 ## block_layouts
 A list of block layouts.
 
