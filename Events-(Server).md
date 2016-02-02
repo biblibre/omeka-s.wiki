@@ -191,12 +191,6 @@ Triggered after edit page markup.
 
 # Miscellaneous Events
 
-## acl
-
-* **services**: The service locator.
-
-Triggered after setting default ACL roles, resources, and rules. Use the event's `getTarget()` to get the ACL object.
-
 ## site_settings.form
 
 * **services**: The service locator.
