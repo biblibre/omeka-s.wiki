@@ -35,10 +35,10 @@ Here are a few tips on how to convert a Omeka 2.x plugin into a Omeka S module
 
 They are very similar but some keys differ
 
-1. Remove "[info]" line
-2. Change "link" to "module_link"
-3. Add "configurable = true" if your plugin is configurable (implements hooks 'config_form' and 'config')
-4. Valid keys at the moment are: name, version, author, configurable, description, module_link, author_link. You can remove the others (you can keep them if you prefer, it's harmless)
+1. Remove `[info]` line
+2. Change `link` to `module_link`
+3. Add `configurable = true` if your plugin is configurable (implements hooks `config_form` and `config`)
+4. Valid keys at the moment are: `name`, `version`, `author`, `configurable`, `description`, `module_link`, `author_link`. You can remove the others (you can keep them if you prefer, it's harmless)
 
 ## config/module.config.php
 
