@@ -2,6 +2,10 @@
 
 Here are a few tips on how to convert a Omeka 2.x plugin into a Omeka S module
 
+* [Directory structure](#directory-structure)
+* [plugin.ini -> config/module.ini](#pluginini---configmoduleini)
+* [Module.php](#modulephp)
+
 ## Directory structure
 
 1. Create the directory structure
