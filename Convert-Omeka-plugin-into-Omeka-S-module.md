@@ -113,3 +113,10 @@ Basically everything will change in this file, and this page won't cover all but
   * `hookUpgrade` -> `upgrade`
   * `hookConfigForm` -> `getConfigForm`
   * `hookConfig` -> `handleConfigForm`
+6. Add this method
+
+    ```php
+    public function getConfig() {
+        return include __DIR__ . '/config/module.config.php';
+    }
+    ```
