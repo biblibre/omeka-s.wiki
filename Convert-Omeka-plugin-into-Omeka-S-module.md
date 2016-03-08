@@ -137,7 +137,7 @@ retrieve it depending on the place you are (controller, view helper, ...)
 * In a controller: `$this->getServiceLocator()`
 * In a view helper: `$this->getView()->getHelperPluginManager()->getServiceLocator()`
 
-### Translate strings
+### __() / Translate strings
 
 * In a controller: `$this->translate('string')`
 * In a view helper: `$translate = $this->getView()->translate('string');`
