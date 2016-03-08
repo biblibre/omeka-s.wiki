@@ -5,6 +5,7 @@ Here are a few tips on how to convert a Omeka 2.x plugin into a Omeka S module
 * [Directory structure](#directory-structure)
 * [plugin.ini -> config/module.ini](#pluginini---configmoduleini)
 * [Module.php](#modulephp)
+* [Recipes](#recipes)
 
 ## Directory structure
 
@@ -124,3 +125,43 @@ Basically everything will change in this file, and this page won't cover all but
         return include __DIR__ . '/config/module.config.php';
     }
     ```
+
+## Recipes
+
+### $serviceLocator
+
+You will need this object almost everywhere, and there are different ways to
+retrieve it depending on the place you are (controller, view helper, ...)
+
+* In the main Module class: `$this->getServiceLocator()`
+* In a controller: `$this->getServiceLocator()`
+* In a view helper: `$this->getView()->getHelperPluginManager()->getServiceLocator()`
+
+### Translate strings
+
+* In a controller: `$this->translate('string')`
+* In a view helper: `$translate = $this->getView()->translate('string');`
+* Everywhere else: `$serviceLocator->get('MvcTranslator')->translate('string')`
+
+### get_option($key) / set_option($key, $value)
+
+* `$serviceLocator->get('Omeka\Settings')->get($key)`
+* `$serviceLocator->get('Omeka\Settings')->set($key, $value)`
+
+### absolute_url($args, $route)
+
+* In a controller: `$this->getView()->url($route, $args)`
+
+### get_view()
+
+* In a controller: `$this->getView()`
+
+### get_record_by_id($recordType, $id)
+
+* In a controller: `$this->api()->read($recordType, $id)`
+* Everywhere else: `$serviceLocator->get('Omeka\ApiManager')->read($recordType, $id)`
+
+### add_translation_source()
+
+* Not useful anymore, set translation path in config/module.config.php
+
