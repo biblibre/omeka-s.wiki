@@ -165,3 +165,6 @@ retrieve it depending on the place you are (controller, view helper, ...)
 
 * Not useful anymore, set translation path in config/module.config.php
 
+### _log($msg, $priority)
+
+* `$serviceLocator->get('Omeka\Logger')->log($priority, $msg)`
