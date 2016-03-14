@@ -131,7 +131,7 @@ Basically everything will change in this file, and this page won't cover all but
 ### $serviceLocator
 
 You will need this object almost everywhere, and there are different ways to
-retrieve it depending on the place you are (controller, view helper, ...)
+retrieve it depending on the where you are (controller, view helper, ...)
 
 * In the main Module class: `$this->getServiceLocator()`
 * In a controller: `$this->getServiceLocator()`
