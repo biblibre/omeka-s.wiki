@@ -49,56 +49,56 @@ Here's a simple example to start with
 
 ```php
 <?php
-return array(
-    'controllers' => array(
-        'invokables' => array(
+return [
+    'controllers' => [
+        'invokables' => [
             'MyModule\Controller\Index' => 'MyModule\Controller\IndexController',
-        ),
-    ),
-    'controller_plugins' => array(
-        'invokables' => array(
+        ],
+    ],
+    'controller_plugins' => [
+        'invokables' => [
             'myControllerPlugin' => 'MyModule\Mvc\Controller\Plugin\MyControllerPlugin',
-        )
-    ),
-    'router' => array(
-        'routes' => array(
-            'my_route' => array(
+        ]
+    ],
+    'router' => [
+        'routes' => [
+            'my_route' => [
                 'type' => 'segment',
-                'options' => array(
+                'options' => [
                     'route' => '/mymodule/:id',
-                    'constraints' => array(
+                    'constraints' => [
                         'id' => '\d+',
-                    ),
-                    'defaults' => array(
+                    ],
+                    'defaults' => [
                         '__NAMESPACE__' => 'MyModule\Controller',
                         'controller' => 'Index',
                         'action' => 'show',
-                    ),
-                ),
-            ),
-        ),
-    ),
-    'view_manager' => array(
-        'template_path_stack' => array(
+                    ],
+                ],
+            ],
+        ],
+    ],
+    'view_manager' => [
+        'template_path_stack' => [
             OMEKA_PATH . '/modules/MyModule/view',
-        ),
-    ),
-    'view_helpers' => array(
-        'invokables' => array(
+        ],
+    ],
+    'view_helpers' => [
+        'invokables' => [
             'myViewHelper' => 'MyModule\View\Helper\MyViewHelper',
-        ),
-    ),
-    'translator' => array(
-        'translation_file_patterns' => array(
-            array(
+        ],
+    ],
+    'translator' => [
+        'translation_file_patterns' => [
+            [
                 'type' => 'gettext',
                 'base_dir' => __DIR__ . '/../language',
                 'pattern' => '%s.mo',
                 'text_domain' => null,
-            ),
-        ),
-    ),
-);
+            ],
+        ],
+    ],
+];
 ```
 
 You can find real examples at https://github.com/omeka-s-modules
